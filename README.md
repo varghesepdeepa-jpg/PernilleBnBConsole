@@ -7,7 +7,7 @@ PernilleBnBConsole is a C# console application that simulates a Bed & Breakfast 
 - Services — Business logic handled by BookingService and RoomRepository
 - Program.cs — Entry point of the console application
 
-##Features
+## Features
 - Room availability management
 - Guest registration and tracking
 - Booking creation and handling
